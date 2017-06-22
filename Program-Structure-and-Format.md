@@ -4,5 +4,4 @@
 * Panel Discussions
 * Lightning Talks with Breakout Sessions
 * Demo and Discuss
-
 ## Pre event activities 
