@@ -13,3 +13,9 @@
    * Call for talks 
     
 * Coordinate with Others
+
+## Potential Format
+
+https://docs.google.com/forms/d/e/1FAIpQLSct_5ijwbxUGCMS4GcYFPV6kJ7p7_s-hDe4QUVsIyYIbuD7hg/viewform?usp=sf_link
+
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSct_5ijwbxUGCMS4GcYFPV6kJ7p7_s-hDe4QUVsIyYIbuD7hg/viewform?embedded=true" width="760" height="500" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
