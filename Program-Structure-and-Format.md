@@ -7,4 +7,5 @@
 
 ## Pre event activities 
 * Research community engagement hangout.
+  * What we will do in the hangouts
 * Coordinate with Others
